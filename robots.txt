@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sluyter-advocaten.nl/sitemap.xml
